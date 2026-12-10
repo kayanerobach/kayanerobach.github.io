@@ -8,4 +8,4 @@ recent: true
 prez: false
 ---
 
-:memo:&nbsp; Our [preprint](https://arxiv.org/abs/2611.00760) on Causal Record Linakge is out!
+:memo:&nbsp; Our [preprint](https://arxiv.org/abs/2611.00760) on Causal Record Linakge is on ArXiv!
