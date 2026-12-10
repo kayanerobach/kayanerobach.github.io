@@ -11,16 +11,20 @@ tikzjax: true
 
 ### Overview
 
-Linked data sets present a valuable resource for causal inference by granting access to broader sets of variables across wider populations and extended time periods. Through record linkage, researchers can control for confounding and investigate long-term outcomes. However, understanding when and how causal inference can be performed on linked data remains an overlooked problem
+Linked data sets present a valuable resource for causal inference by granting access to broader sets of variables across wider populations and extended time periods. Through record linkage, researchers can control for confounding and investigate long-term outcomes. However, understanding when and how causal inference can be performed on linked data remains an overlooked problem.
 
-In this project we examine how record linkage conflicts with the assumptions required for identifying causal effects. Our investigation reveals that linkage errors result in inconsistencies in the causal framework, leading to attenuation bias (due to linked profiles discrepancy and opposite contributions) in the inference. In attempting to address this bias by being more stringent on the linkage, positivity / population distributions overlap are curtailed and sampling bias inadvertently emerges.
+In this project, we formalise the task of causal inference on linked data, we explore the impact of record linkage on the conditions necessary for identification of a causal effect, we address recoverability from selection sampling bias. Our investigation reveals that linkage errors result in inconsistencies in the causal framework, leading to attenuation bias in the inference and lack of internal validity in the linked sample. In attempting to address this bias by being more stringent on the linkage population distributions overlap are curtailed and sampling bias inadvertently emerges. A trade-off arises: between the bias resulting from linkage errors and the bias resulting from the selection process induced by rigour in the linked data.
 
-We demonstrate how to generalise the effect estimated on rigorously linked data and discuss how linkage decisions should be informed accordingly. Importantly, we identify when existing and novel solutions support valid causal inference on linked data and when inference should be treated with caution or even abandoned. We propose strategies to report on the estimated effect uncertainty and we illustrate the challenges raised and the potential solutions using a simulation study and real data from a Study on Women's Health.
+We demonstrate how to generalise the effect estimated on rigorously but atypical linked data and discuss how linkage decisions should be informed accordingly. Importantly, we identify when existing and novel solutions support valid causal inference on linked data and when inference should be treated with caution or even abandoned. We propose strategies to report on the estimated effect uncertainty and we illustrate the challenges raised and the potential solutions using a simulation study and real data from a Study on Women's Health.
 
 ### Article
 
-In this project, we formalise the task of causal inference on linked data, we explore the impact of record linkage on the conditions necessary for identification of a causal effect, we address recoverability from selection sampling bias. A trade-off arises: between the bias resulting from linkage errors and the bias resulting from the selection process induced by rigour in the linked data. We provide solutions using generalisability methods to estimate the causal effect on atypical records linked through record linkage.
-<br>
+<div style="margin-left: 30px;">
+  <a href="https://arxiv.org/abs/2611.00760" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-file" title="Arxiv" style="font-size: 74px;"></i>
+    <span style="font-size: 24px;">arXiv</span>
+  </a> 
+</div>
 
 <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
     {% include repository/repo.liquid username='robachowyk' repository='robachowyk/CausalRL-experiments' %}

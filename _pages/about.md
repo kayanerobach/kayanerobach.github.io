@@ -36,4 +36,4 @@ My interests span Causal Inference, Machine Learning, Data Fusion, Explainabilit
 <br>
 <br>
 
-My PhD research is being supervised by [Stéphanie van der Pas](https://www.stephanievanderpas.nl/), [Michel Hof](https://pure.amsterdamumc.nl/en/persons/michel-hof) and [Mark van de Wiel](https://www.bigstatistics.nl/mark-van-de-wiel/), in the [BigStatistics](https://www.bigstatistics.nl/) group of the department of Epidemiology and Data Science at the [Amsterdam UMC](https://www.amc.nl/web/home.htm).
+My PhD research was supervised by [Stéphanie van der Pas](https://www.stephanievanderpas.nl/), [Michel Hof](https://pure.amsterdamumc.nl/en/persons/michel-hof) and [Mark van de Wiel](https://www.bigstatistics.nl/mark-van-de-wiel/), in the [BigStatistics](https://www.bigstatistics.nl/) group of the department of Epidemiology and Data Science at the [Amsterdam UMC](https://www.amc.nl/web/home.htm).
